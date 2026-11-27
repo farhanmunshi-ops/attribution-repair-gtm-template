@@ -1,0 +1,5 @@
+homepage: "https://attributionrepair.com"
+documentation: "https://attributionrepair.com/guides/hubspot-google-ads-deal-revenue/"
+versions:
+  - sha: "4cb615a1701be478b16cf5c8b58c93bcff65ec8d"
+    changeNotes: "Initial release: Single-Click-ID guard (gclid/wbraid/gbraid mutual exclusion), Gmail/email normalization, and E.164 phone formatting for Server-Side GTM."
